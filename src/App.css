@@ -1,0 +1,76 @@
+/* App.css */
+
+.app {
+  font-family: 'Poppins', sans-serif; /* Modern font */
+  background-color: #f0f2f5;  /* Light gray background */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+h3 {
+  color: #333;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.app-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.box {
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  background-color: #ffffff;  /* White background for better contrast */
+  color: #333;  /* Dark text for visibility */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+button {
+  padding: 12px 28px;
+  font-size: 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+p {
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #000000; /* Black text so it's visible */
+}
+
+/* Optional: styling the "Check Leader" button differently */
+.app > button {
+  margin-top: 40px;
+  background-color: #28a745;
+}
+
+.app > button:hover {
+  background-color: #1e7e34;
+}
+
+.leader {
+  color: #000000;
+}
